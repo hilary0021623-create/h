@@ -39,7 +39,7 @@ button{margin-top:20px;background:var(--red);color:#fff;border:0}
 </section>
 </main>
 <script>
-const API = '請貼上 Apps Script 網頁應用程式網址';
+const API = 'https://script.google.com/macros/s/AKfycbzzcFcIXRbCqz_Qv8aJ_GW3iVi_i-sOnX9Ma4qPHuDH1X_5i4UgssJsFMagG5LWbIG3sg/exec';
 const today = new Date().toLocaleDateString('sv-SE', {timeZone:'Asia/Taipei'});
 f.date.value = f.date.min = today;
 f.qty.oninput = () => sum.textContent = (Number(f.qty.value) || 0) * 30;
