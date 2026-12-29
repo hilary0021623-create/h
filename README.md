@@ -39,7 +39,7 @@ button{margin-top:20px;background:var(--red);color:#fff;border:0}
 </section>
 </main>
 <script>
-const API = 'https://script.google.com/macros/s/AKfycbzXpyVI5uX-rcDWuaIMSAtjMSrBRnFHnG6528Hz_Q634WNJ3WWeiyGBmMdqJT_7x7mrGQ/exec';
+const API = 'https://script.google.com/macros/library/d/1erLvZr2PrCUsaTwSVvgeOJ4zvPQGQPJtqV7RKl01Zws65RnO9iWV8_ps/6';
 const today = new Date().toLocaleDateString('sv-SE', {timeZone:'Asia/Taipei'});
 f.date.value = f.date.min = today;
 f.qty.oninput = () => sum.textContent = (Number(f.qty.value) || 0) * 30;
